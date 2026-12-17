@@ -1,0 +1,21 @@
+:root {
+  --cc-bg: #1f1f21;
+  --noti-border-color: rgba(71, 70, 72, 1);
+  --noti-bg: 31,31,33;
+  --noti-bg-alpha: 0.95;
+  --noti-bg-darker: #1b1b1d;
+  --noti-bg-hover: #2a2a2b;
+  --noti-bg-focus: rgba(53, 52, 54, 1);
+  --noti-close-bg: #2a2a2b;
+  --noti-close-bg-hover: #353436;
+  --text-color: #e4e2e3;
+  --text-color-disabled: #c8c6c7;
+  --bg-selected: #c2c6d6;
+  --notification-icon-size: 64px;
+  --notification-app-icon-size: calc(var(--notification-icon-size) / 3);
+  --notification-group-icon-size: 32px;
+  --mpris-album-art-overlay: rgba(0, 0, 0, 1);
+  --mpris-button-hover: rgba(194, 198, 214, 1);
+  --mpris-album-art-icon-size: 96px;
+  --widget-volume-row-icon-size: 24px;
+}

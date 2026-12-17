@@ -1,0 +1,87 @@
+general {
+    hide_cursor = true
+    grace = 0
+}
+
+# Фон: размытый снимок твоего экрана (картинка не нужна)
+background {
+    monitor =
+    path = screenshot
+    blur_passes = 3
+    blur_size = 8
+    brightness = 0.6
+    contrast = 0.9
+    vibrancy = 0.2
+}
+
+# Большие часы
+label {
+    monitor =
+    text = cmd[update:1000] echo "$(date +'%H:%M')"
+    color = rgba(255, 255, 255, 1.0)
+    font_size = 150
+    font_family = Inter Bold
+    position = 0, 220
+    halign = center
+    valign = center
+}
+
+# Дата
+label {
+    monitor =
+    text = cmd[update:60000] echo "$(date +'%A, %d %B')"
+    color = rgba(200, 200, 255, 0.9)
+    font_size = 24
+    font_family = Inter
+    position = 0, 110
+    halign = center
+    valign = center
+}
+
+# Приветствие
+label {
+    monitor =
+    text = Привет, $USER
+    color = rgba(255, 255, 255, 0.9)
+    font_size = 20
+    font_family = Inter
+    position = 0, 0
+    halign = center
+    valign = center
+}
+
+# Поле пароля с градиентной рамкой
+input-field {
+    monitor =
+    size = 320, 56
+    outline_thickness = 3
+    dots_size = 0.25
+    dots_spacing = 0.35
+    dots_center = true
+    outer_color = rgba(180, 130, 255, 1.0) rgba(90, 180, 255, 1.0) 45deg
+    inner_color = rgba(20, 20, 30, 0.7)
+    font_color = rgba(255, 255, 255, 1.0)
+    fade_on_empty = false
+    placeholder_text = <i>Введи пароль...</i>
+    hide_input = false
+    rounding = 28
+    check_color = rgba(255, 200, 80, 1.0)
+    fail_color = rgba(255, 90, 110, 1.0)
+    fail_text = <i>Неверно ($ATTEMPTS)</i>
+    capslock_color = rgba(255, 200, 80, 1.0)
+    position = 0, -90
+    halign = center
+    valign = center
+}
+
+# Сколько работает компьютер (внизу экрана)
+label {
+    monitor =
+    text = cmd[update:60000] echo "$(uptime -p)"
+    color = rgba(255, 255, 255, 0.5)
+    font_size = 14
+    font_family = Inter
+    position = 0, 40
+    halign = center
+    valign = bottom
+}
