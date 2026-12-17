@@ -20,5 +20,3 @@ vicinae-bin-debug
 waypaper
 wlogout
 wlogout-debug
-yay
-yay-debug
